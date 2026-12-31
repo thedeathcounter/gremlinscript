@@ -81,7 +81,7 @@
     try { sessionStorage.setItem(STATE_KEY, JSON.stringify(estado)); } catch {}
   }
   const painel = document.createElement("div");
-  painel.id = "Chaos-hub";
+  painel.id = "chaos-hub";
   Object.assign(painel.style, {
     position: "fixed",
     top: estado.posY ? `${estado.posY}px` : "20px",
