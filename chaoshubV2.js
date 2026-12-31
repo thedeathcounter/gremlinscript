@@ -1,7 +1,7 @@
 (() => {
   if (document.currentScript?.dataset.proxyHub !== "1") return;
 
-  const idExistente = document.getElementById("codin-auto-hub");
+  const idExistente = document.getElementById("chaos-hub");
   if (idExistente) idExistente.remove();
 
   // Lista interna fixa de IDs (edite aqui no arquivo quando quiser adicionar mais)
@@ -36,7 +36,7 @@
 
   // Janela com tamanho fixo (300px x 340px)
   const painel = document.createElement("div");
-  painel.id = "codin-auto-hub";
+  painel.id = "chaos-hub";
   Object.assign(painel.style, {
     position: "fixed",
     top: estado.posY ? `${estado.posY}px` : "20px",
@@ -67,7 +67,7 @@
   });
 
   const titulo = document.createElement("span");
-  titulo.innerText = "⚡ Auto Hub";
+  titulo.innerText = "Chaos Hub";
   Object.assign(titulo.style, { fontWeight: "bold", fontSize: "13px", color: "#89b4fa", pointerEvents: "none" });
 
   const botoesTopo = document.createElement("div");
