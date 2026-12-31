@@ -283,7 +283,7 @@
   }
 
   const campoDelay = criarCampoNumero("Delay Final (seg):", estado.delaySeg, 1, 600, (v) => { estado.delaySeg = v; });
-  const campoSimult = criarCampoNumero("Simultâneas:", estado.simultaneas, 1, 10, (v) => { estado.simultaneas = v; });
+  const campoSimult = criarCampoNumero("Simultâneas:", estado.simultaneas, 1, 100, (v) => { estado.simultaneas = v; });
   gridConfig.append(campoDelay, campoSimult);
 
   const btnToggleAuto = document.createElement("button");
